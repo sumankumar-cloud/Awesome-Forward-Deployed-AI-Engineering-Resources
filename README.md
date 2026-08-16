@@ -41,6 +41,7 @@ A curated list of production-grade frameworks, tools, research, and certificatio
 * **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** — NVIDIA toolkit for adding programmable guardrails to LLM applications.
 * **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** — Framework for validating and structuring LLM outputs.
 * **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** — Open-source AI observability for tracing, evaluations, and prompt debugging.
+* **[Agent QA](https://github.com/vostride/agent-qa)** — Application-level web and mobile regression QA with CLI/MCP, persistent test memory, retained evidence, and failure triage; complements model and trajectory evaluation.
 
 ---
 
