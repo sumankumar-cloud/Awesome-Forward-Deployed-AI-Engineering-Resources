@@ -33,6 +33,7 @@ A curated list of production-grade frameworks, tools, research, and certificatio
 * **[LangGraph](https://github.com/langchain-ai/langgraph)** — Library for building stateful, multi-actor applications with LLMs.
 * **[CrewAI](https://github.com/crewAIInc/crewAI)** — Framework for orchestrating autonomous AI agents.
 * **[AutoGen](https://github.com/microsoft/autogen)** — Microsoft's multi-agent conversation framework.
+* **[ReMynd](https://remyndai.com)** — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
