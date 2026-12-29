@@ -41,6 +41,7 @@ A curated list of production-grade frameworks, tools, research, and certificatio
 * **[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails)** — NVIDIA toolkit for adding programmable guardrails to LLM applications.
 * **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** — Framework for validating and structuring LLM outputs.
 * **[Arize Phoenix](https://github.com/Arize-ai/phoenix)** — Open-source AI observability for tracing, evaluations, and prompt debugging.
+* **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)** — Trace recorded n8n mission steps to observation receipts and compare successive runs.
 
 ---
 
